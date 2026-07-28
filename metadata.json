@@ -1,0 +1,6 @@
+{
+  "name": "Squad Auction",
+  "description": "Interactive 2-Player Football Squad Auction Game (كروت مزاد التشكيلات) with 4-3-3 formation pitches, real-time bidding, and squad overall evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
